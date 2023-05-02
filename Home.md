@@ -17,3 +17,5 @@ Phase III - Proposal: The Database Model Explained
 
 Phase IV - Final Report & Presentation
 https://youtu.be/SuaGMvaKRxc
+[CAB Final Report.pdf](https://github.com/TCNJ-degoodj/cab-project-5/files/11377747/CAB.Final.Report.pdf)
+
