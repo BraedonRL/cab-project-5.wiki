@@ -1,5 +1,8 @@
 Welcome to the cab-project-5 wiki!
 
+Phase I - Initial Video Proposal
+https://youtu.be/CyUD6vblZwo
+
 Phase II - Proposal
 [Group 5 Proposal.pdf](https://github.com/TCNJ-degoodj/cab-project-5/files/11369379/Group.5.Proposal.pdf)
 
